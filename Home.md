@@ -1,0 +1,3 @@
+Welcome to the trackGrainsPF wiki!
+
+(MC 8/5/2024) planning to add matlab script to combine .dat files into 4D array
